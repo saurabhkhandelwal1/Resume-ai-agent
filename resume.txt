@@ -1,0 +1,36 @@
+John Doe
+Email: john.doe@email.com | Phone: (555) 123-4567
+LinkedIn: linkedin.com/in/johndoe | GitHub: github.com/johndoe
+San Francisco, CA
+
+OBJECTIVE
+Looking for a software engineering position where I can use my skills.
+
+EXPERIENCE
+
+Software Developer
+ABC Tech Solutions, San Francisco, CA
+Jan 2022 - Present
+- Worked on backend systems
+- Helped with database stuff
+- Did some API work
+- Attended team meetings
+- Fixed bugs
+
+Junior Developer
+XYZ Startup, San Jose, CA
+Jun 2020 - Dec 2021
+- Wrote code
+- Helped the team
+- Learned new technologies
+- Did testing
+
+EDUCATION
+
+Bachelor of Science in Computer Science
+University of California, Berkeley
+Graduated: May 2020
+GPA: 3.6
+
+SKILLS
+Python, JavaScript, SQL, HTML, CSS, Git, problem solving, teamwork, communication

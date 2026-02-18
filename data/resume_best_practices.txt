@@ -1,0 +1,168 @@
+== RESUME FORMATTING BEST PRACTICES ==
+
+1. Keep your resume to 1 page for early-career professionals (0-10 years experience) and 2 pages maximum for senior professionals.
+2. Use a clean, professional font such as Calibri, Arial, Garamond, or Cambria in 10-12pt size.
+3. Maintain consistent formatting throughout — uniform font sizes, bullet styles, and spacing.
+4. Use 0.5 to 1-inch margins on all sides to maximize space while maintaining readability.
+5. Save and send your resume as a PDF to preserve formatting across all devices and systems.
+6. Use clear section headings (e.g., Experience, Education, Skills) with bold or slightly larger font.
+7. Avoid graphics, images, tables, or columns that may confuse Applicant Tracking Systems (ATS).
+8. Use standard section titles that ATS software can recognize rather than creative alternatives.
+
+== CONTACT INFORMATION ==
+
+1. Include your full name, phone number, professional email address, and LinkedIn profile URL.
+2. Add your city and state (full street address is no longer necessary).
+3. Include a link to your portfolio, GitHub, or personal website if relevant to the role.
+4. Use a professional email address (firstname.lastname@domain.com), never a novelty email.
+
+== PROFESSIONAL SUMMARY / OBJECTIVE ==
+
+1. Write a 2-3 sentence professional summary highlighting your key skills, years of experience, and career focus.
+2. Tailor your summary to each specific job you apply for, incorporating keywords from the job description.
+3. Use a professional summary (not an objective statement) unless you are a recent graduate or career changer.
+4. Lead with your strongest qualification or most impressive achievement.
+5. Avoid vague buzzwords like "hard-working," "team player," or "go-getter" — instead, show evidence.
+
+== WORK EXPERIENCE ==
+
+1. List work experience in reverse chronological order — most recent job first.
+2. Include company name, job title, location (city, state), and dates of employment (month/year).
+3. Use 3-6 bullet points per role, focusing on accomplishments rather than duties.
+4. Start each bullet point with a strong action verb (e.g., Led, Developed, Implemented, Optimized, Delivered).
+5. Quantify achievements wherever possible — use numbers, percentages, dollar amounts, and timeframes.
+   - Weak: "Improved sales performance."
+   - Strong: "Increased quarterly sales revenue by 35% ($1.2M) by implementing a new CRM pipeline strategy."
+6. Use the XYZ formula: "Accomplished [X] as measured by [Y] by doing [Z]."
+7. Focus on impact and results, not just responsibilities.
+8. Tailor bullet points to match the language and requirements of the target job description.
+9. Remove outdated or irrelevant experience that does not support your current career goals.
+10. Include only the last 10-15 years of experience unless earlier roles are highly relevant.
+
+== ACTION VERBS TO USE ==
+
+Leadership: Led, Directed, Managed, Oversaw, Spearheaded, Orchestrated, Championed
+Achievement: Achieved, Exceeded, Delivered, Surpassed, Attained, Earned
+Creation: Developed, Designed, Built, Created, Established, Launched, Initiated
+Improvement: Improved, Optimized, Enhanced, Streamlined, Revamped, Transformed, Modernized
+Analysis: Analyzed, Assessed, Evaluated, Researched, Identified, Diagnosed
+Communication: Presented, Negotiated, Collaborated, Coordinated, Facilitated, Authored
+Technical: Engineered, Programmed, Automated, Configured, Deployed, Integrated, Architected
+
+== SKILLS SECTION ==
+
+1. Create a dedicated skills section listing both hard skills (technical) and soft skills.
+2. Prioritize hard skills and tools relevant to the job description.
+3. Group skills by category (e.g., Programming Languages, Tools & Platforms, Methodologies).
+4. Include specific tool and technology names rather than generic terms (e.g., "Python, TensorFlow, PostgreSQL" instead of "programming").
+5. Match skill keywords exactly to the job posting to pass ATS filters.
+6. Remove outdated or irrelevant skills that do not add value.
+7. Do not exaggerate proficiency levels — be prepared to demonstrate any listed skill.
+
+== EDUCATION ==
+
+1. List your highest degree first, followed by school name, graduation date, and location.
+2. Include GPA only if it is 3.5 or above and you are a recent graduate (within 2-3 years).
+3. Add relevant coursework, honors, dean's list, or academic awards only if you are a recent graduate.
+4. For experienced professionals, keep education brief — degree, school, and year are sufficient.
+5. Include relevant certifications, bootcamps, or professional development courses in a separate section or under education.
+
+== CERTIFICATIONS AND TRAINING ==
+
+1. List relevant certifications with the certifying body and date obtained.
+2. Prioritize industry-recognized certifications (e.g., AWS Solutions Architect, PMP, Google Analytics, CPA).
+3. Include ongoing or in-progress certifications with "Expected [date]" notation.
+4. Remove expired or irrelevant certifications unless they demonstrate breadth of knowledge.
+
+== PROJECTS SECTION ==
+
+1. Include a projects section if you are a student, career changer, or in a tech/creative field.
+2. For each project, include: project name, brief description, technologies used, and outcome/impact.
+3. Link to live projects, GitHub repos, or demos when possible.
+4. Quantify project outcomes (e.g., "Built a web app serving 5,000+ monthly active users").
+5. Describe your specific role and contributions if it was a team project.
+
+== ATS (APPLICANT TRACKING SYSTEM) OPTIMIZATION ==
+
+1. Use standard section headings that ATS can parse: "Work Experience," "Education," "Skills."
+2. Incorporate exact keywords and phrases from the job description throughout your resume.
+3. Avoid placing critical information inside headers, footers, text boxes, or images.
+4. Do not use special characters, icons, or emojis that ATS cannot read.
+5. Use simple bullet points (•) rather than custom symbols.
+6. Spell out acronyms at least once, then include the abbreviation (e.g., "Search Engine Optimization (SEO)").
+7. Use both the long-form and abbreviation of technical terms to maximize keyword matching.
+8. Test your resume with an ATS scanner tool before submitting.
+
+== TAILORING YOUR RESUME ==
+
+1. Customize your resume for every job application — never send a generic resume.
+2. Study the job description carefully and mirror its language in your resume.
+3. Reorder bullet points to lead with the most relevant experience for each application.
+4. Adjust your professional summary to align with the specific role and company.
+5. Research the company's values and culture, and subtly reflect alignment in your resume.
+
+== COMMON MISTAKES TO AVOID ==
+
+1. Typos and grammatical errors — proofread multiple times and use tools like Grammarly.
+2. Using first person pronouns ("I," "me," "my") — write in implied first person.
+3. Including irrelevant personal information (age, marital status, photo) unless culturally required.
+4. Using an unprofessional email address.
+5. Listing job duties instead of achievements.
+6. Using vague, unmeasurable statements.
+7. Including "References available upon request" — this is outdated and unnecessary.
+8. Using overly complex or creative formatting that breaks ATS parsing.
+9. Having large gaps unexplained — address gaps briefly if relevant.
+10. Exaggerating or fabricating experience — background checks will catch this.
+
+== INDUSTRY-SPECIFIC TIPS ==
+
+Technology / Software Engineering:
+- Include a Technical Skills section prominently, listing languages, frameworks, databases, and tools.
+- Link to your GitHub profile, portfolio, or notable open-source contributions.
+- Highlight system scale (e.g., "Architected microservices handling 10M+ requests/day").
+- Mention Agile/Scrum methodology experience.
+
+Data Science / Machine Learning:
+- Highlight specific models, algorithms, and tools (e.g., "Built XGBoost model achieving 94% accuracy").
+- Include publications, Kaggle rankings, or research contributions.
+- Emphasize data pipeline experience and scale of datasets worked with.
+
+Marketing / Business:
+- Quantify campaign performance (ROI, conversion rates, customer acquisition costs).
+- Highlight tools like Google Analytics, HubSpot, Salesforce, or Tableau.
+- Showcase revenue impact and growth metrics.
+
+Finance / Accounting:
+- Include relevant certifications (CPA, CFA, Series 7).
+- Highlight regulatory compliance knowledge and risk management experience.
+- Quantify portfolio sizes, cost savings, or efficiency improvements.
+
+Healthcare:
+- Include licenses, certifications, and clinical hours.
+- Highlight patient outcomes and quality metrics.
+- Mention EHR/EMR system experience.
+
+== RESUME POWER METRICS ==
+
+When quantifying achievements, consider these dimensions:
+- Revenue: "Generated $500K in new business..."
+- Efficiency: "Reduced processing time by 40%..."
+- Scale: "Managed a team of 15 across 3 departments..."
+- Growth: "Grew user base from 10K to 100K in 6 months..."
+- Cost Savings: "Saved $200K annually by automating..."
+- Quality: "Improved customer satisfaction score from 3.2 to 4.8..."
+- Speed: "Delivered project 3 weeks ahead of schedule..."
+- Innovation: "Filed 2 patents for novel compression algorithms..."
+
+== FINAL CHECKLIST BEFORE SUBMITTING ==
+
+[ ] Resume is tailored to the specific job description
+[ ] No spelling or grammar errors
+[ ] Consistent formatting and alignment throughout
+[ ] All achievements are quantified where possible
+[ ] Strong action verbs begin each bullet point
+[ ] Contact information is complete and professional
+[ ] Saved as PDF with a professional filename (e.g., "John_Doe_Resume.pdf")
+[ ] Resume passes ATS scanning check
+[ ] File size is reasonable (under 2MB)
+[ ] All links (LinkedIn, portfolio, GitHub) are working and up to date

@@ -1,0 +1,56 @@
+graph TD
+    A["📄 resume.txt<br/>User's Resume"] --> C["Main Agent Pipeline<br/>main.py"]
+    B["resume_best_practices.txt<br/>Knowledge Base"] --> D["Embedding & Indexing<br/>rag.py"]
+
+    subgraph RAG ["RAG Pipeline"]
+        D --> E["FAISS Vector Store<br/>Semantic Index"]
+        E --> F["Retrieval<br/>Top-K Best Practices"]
+    end
+
+    A --> F
+    F --> C
+
+    subgraph Agent ["Agent Core"]
+        C --> G["Resume Analysis<br/>RAG-Augmented Prompt"]
+        G --> H["Tool Calling<br/>tools.py"]
+        H --> I["Self-Reflection<br/>reflection.py"]
+        I --> J["Evaluation<br/>evaluator.py"]
+    end
+
+    subgraph Scoring ["Structured Scoring via Function Calling"]
+        H --> H1["Clarity Score 1-10"]
+        H --> H2["Impact Score 1-10"]
+        H --> H3["ATS Alignment 1-10"]
+    end
+
+    subgraph Reflection ["Self-Reflection Loop"]
+        I --> I1{"Are suggestions<br/>specific?"}
+        I --> I2{"Are suggestions<br/>quantifiable?"}
+        I --> I3{"Are suggestions<br/>actionable?"}
+        I1 --> I4["Rewrite weak<br/>suggestions"]
+        I2 --> I4
+        I3 --> I4
+    end
+
+    subgraph Eval ["Output Evaluation"]
+        J --> J1["Relevance 1-10"]
+        J --> J2["Clarity 1-10"]
+        J --> J3["Specificity 1-10"]
+    end
+
+    J --> K["Final Output"]
+    K --> L["LinkedIn Post<br/>post_generator.py<br/>Optional: --with-post"]
+
+    subgraph Tech ["Technology Stack"]
+        T1["Google Gemini 2.5 Flash"]
+        T2["FAISS Vector Store"]
+        T3["Gemini Embedding-001"]
+        T4["Python + google-genai SDK"]
+    end
+
+    style RAG fill:#1a1a2e,stroke:#16213e,color:#e0e0e0
+    style Agent fill:#0f3460,stroke:#16213e,color:#e0e0e0
+    style Scoring fill:#533483,stroke:#16213e,color:#e0e0e0
+    style Reflection fill:#e94560,stroke:#16213e,color:#e0e0e0
+    style Eval fill:#0a9396,stroke:#16213e,color:#e0e0e0
+    style Tech fill:#2d3436,stroke:#636e72,color:#e0e0e0
